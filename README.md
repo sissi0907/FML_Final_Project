@@ -4,9 +4,9 @@ Fork this repository once for your team and use the fork as the single record of
 
 ## Project information
 
-- **Project title:** [Replace with your project title]
-- **Team members:** [Replace with names]
-- **Repository URL:** [Replace with the URL of your team's fork]
+- **Project title:** Weather, Time, and Traffic Volume V.S. Car Crash Frequency
+- **Team members:** [Sissi Wang, Alex Tan, Sadat Hassan]
+- **Repository URL:** [github.com/sissi0907/FML_Final_Project](https://github.com/sissi0907/FML_Final_Project)
 
 ## Repository structure
 
